@@ -1,0 +1,325 @@
+@import url('https://googleapis.com');
+
+nav{
+    display: flex;
+    width: 100%;
+    height: 70px;
+    border: 2px solid black;
+}
+
+div{
+    border: 2px solid black;
+}
+
+h2 && h4{
+    font-family: 'Bangers', cursive, sans-serif;
+}
+
+p{
+    font-family: 'Poppins', sans-serif;
+}
+
+#nav_logo{
+    width: 50px;
+    height: 50px;
+    align-self: center;
+    margin-left: 20px;
+}
+
+#center_of_nav{
+    align-self: center;
+    justify-self: center;
+    margin: auto;
+    border: none;
+}
+
+#active_page{
+    text-decoration-line: underline;
+    text-decoration-color: #FFC928;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav_text{
+    padding: 10px;
+}
+
+#search_button{
+    display: flex;
+    margin-right: 25px;
+    align-self: center;
+    background: #FFC928;
+    height: 30px;
+    width: 80px;
+    align-items: center;
+    justify-content: center;
+}
+
+#banner{
+    background: #FFF5E8;
+    display: grid;
+    grid-template-columns: 1fr, 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    width: 800px;
+    height: 250px;
+    margin: auto;
+}
+
+#banner_title{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    padding-left: 40px;
+    margin-top: 70px;
+}
+
+#banner_text{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    padding-left: 40px;
+    margin-top: 0px;
+}
+
+#pig{
+    grid-column: 2/3;
+    grid-row: 1/3;
+    height: 200px;
+    margin: auto;
+}
+
+#sub_nav{
+    border: 2px solid black;
+    width: 800px;
+    display: grid;
+    grid-template-columns: 1fr, 1fr;
+    grid-template-rows: 1fr, 1fr;
+    margin: auto;
+}
+
+#sub_nav_title{
+    grid-column: 1/3;
+    justify-self: center;
+}
+
+#meal_ideas_box{
+    justify-items: center;
+    margin: auto;
+    width: 300px;
+    height: 210px;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px #FF9292;
+}
+
+#meal_box_img{
+    width: 280px;
+    text-align: center;
+    margin-top: 10px;
+    background: #FFF5E8;
+}
+
+#meal_img{
+    width: 150px;
+}
+
+#money_hacks_box{
+    justify-items: center;
+    margin: auto;
+    width: 300px;
+    height: 210px;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px #FF9292;
+}
+
+#money_hacks_img{
+    width: 280px;
+    text-align: center;
+    margin-top: 10px;
+    background: #FFF5E8;
+}
+
+#light_bulb{
+    width: 100px;
+}
+
+.nav_btn{
+    display: flex;
+    background: #FFC928;
+    width: 100px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.box_header{
+    font-size: 16px;
+    margin: 0;
+}
+
+.box_text{
+    font-size: 8px;
+}
+
+footer{
+    background: #FFC928;
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+}
+
+#logos_div{
+    margin-left: auto;
+    border: none;
+    justify-self: center;
+    align-self: center;
+}
+
+.logo{
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+}
+
+#meal_banner{
+    width: 800px;
+    background: #FFF5E8;
+    padding: 10px;
+}
+
+.main_page{
+    margin: auto;
+}
+
+#meal_options{
+    width: 800px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr, 1fr;
+    column-gap: 30px;
+    row-gap: 30px;
+}
+
+.meal{
+    width: 225px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    padding: 5px;
+    box-shadow: 5px 5px #FF9292;
+}
+
+.meal_img{
+    width: 200px;
+}
+
+.meal_description{
+    font-size: 0.75em;
+}
+
+.recipe_btn{
+    background: #FFC928;
+    width: 100px;
+    height: 40px;
+    margin: auto;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+#grocery_div{
+    background: #FFF5E8;
+    display: flex;
+    width: 820px;
+    margin: auto;
+    justify-items: center;
+}
+
+#grocery_description{
+    justify-self: center;
+    align-self: center;
+    background: black;
+    width: 400px;
+    height: 70px;
+    padding: 10px;
+    margin-left: 50px;
+    box-shadow: 5px 5px #FFC928;
+}
+
+.grocery_text{
+    color: white;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#download_list{
+    background-color: #FFC928;
+    height: 30px;
+    width: 120px;
+    color: black;
+    font-weight: bold;
+    
+}
+
+#grocery_list_div{
+    width: 200px;
+    margin-left: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#grocery_list{
+    width: 100px;
+    padding-left: 50px;
+    padding-top: 1%;
+}
+
+#money_hacks_banner{
+    background-color: #FFF5E8;
+    width: 850px;
+    padding-left: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: auto;
+}
+
+#money_hack_page{
+    padding-left: 50px;
+    padding-right: 50px;
+    width: 800px;
+    margin: auto;
+}
+
+.money_hack_div{
+    padding: 20px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr, 1fr;
+    grid-template-rows: 1fr, 1fr;
+    column-gap: 20px;
+}
+
+.money_hack_img_div{
+    width: 200px;
+    height: 150px;
+    display: flex;
+    grid-column: 1/2;
+    grid-row: 1/3;
+    background-color: #FFF5E8;
+}
+
+.money_hack_img{
+    width: 50%;
+    justify-self: center;
+    align-self: center;
+    margin: auto;
+}
+
+.money_hack_name{
+    grid-column: 2/3;
+}
