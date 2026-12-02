@@ -10,7 +10,6 @@ nav{
 div{
     border: 2px solid black;
     padding-top: 5px;
-    margin-bottom: 20px;
 }
 
 h2 && h4{
@@ -70,6 +69,8 @@ a{
     width: 800px;
     height: 250px;
     margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
 
 #banner_title{
@@ -100,6 +101,7 @@ a{
     grid-template-columns: 1fr, 1fr;
     grid-template-rows: 1fr, 1fr;
     margin: auto;
+    margin-bottom: 5px;
 }
 
 #sub_nav_title{
@@ -118,6 +120,7 @@ a{
 
 #meal_box_img{
     width: 280px;
+    height: 120px;
     text-align: center;
     margin-top: 10px;
     background: #FFF5E8;
@@ -131,13 +134,14 @@ a{
     justify-items: center;
     margin: auto;
     width: 300px;
-    height: 210px;
+    height: 230px;
     margin-bottom: 20px;
     box-shadow: 5px 5px #FF9292;
 }
 
 #money_hacks_img{
     width: 280px;
+    height: 120px;
     text-align: center;
     margin-top: 10px;
     background: #FFF5E8;
@@ -170,6 +174,7 @@ footer{
     border: 2px solid black;
     padding: 10px;
     display: flex;
+    margin-bottom: auto;
 }
 
 #logos_div{
