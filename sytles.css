@@ -113,7 +113,7 @@ a{
     justify-items: center;
     margin: auto;
     width: 300px;
-    height: 210px;
+    height: 230px;
     margin-bottom: 20px;
     box-shadow: 5px 5px #FF9292;
 }
@@ -194,10 +194,13 @@ footer{
     width: 800px;
     background: #FFF5E8;
     padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
 
 .main_page{
     margin: auto;
+    margin-bottom: 5px;
 }
 
 #meal_options{
@@ -244,6 +247,7 @@ footer{
     width: 820px;
     margin: auto;
     justify-items: center;
+    margin-bottom: 5px;
 }
 
 #grocery_description{
@@ -293,6 +297,8 @@ footer{
     padding-top: 20px;
     padding-bottom: 20px;
     margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
 
 #money_hack_page{
@@ -300,6 +306,7 @@ footer{
     padding-right: 50px;
     width: 800px;
     margin: auto;
+    margin-bottom: 5px;
 }
 
 .money_hack_div{
@@ -309,6 +316,7 @@ footer{
     grid-template-columns: 1fr, 1fr;
     grid-template-rows: 1fr, 1fr;
     column-gap: 20px;
+    margin-bottom: 3px;
 }
 
 .money_hack_img_div{
